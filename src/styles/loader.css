@@ -1,0 +1,23 @@
+.loader__triangle svg {
+  stroke: var(--main-color);
+}
+
+.eSUIeZ {
+  transform-origin: 50% 65%;
+}
+
+.loader__triangle polygon {
+  stroke-width: 2;
+}
+
+.hUhbKW {
+  stroke-dasharray: 17;
+  animation: 2.5s cubic-bezier(0.35, 0.04, 0.63, 0.95) 0s infinite normal none
+    running eXPAPZ;
+}
+
+@keyframes eXPAPZ {
+  100% {
+    stroke-dashoffset: 136;
+  }
+}

@@ -1,0 +1,21 @@
+.custom-btn {
+  color: var(--main-text-color);
+  font-family: var(--font-big-shoulders);
+  font-size: 1.8rem;
+  font-weight: 700;
+  line-height: 2.15rem;
+  background-color: var(--main-background-color);
+  border: 0.1rem solid var(--main-color);
+  transition:
+    background-color var(--transition-element),
+    border var(--transition-element),
+    box-shadow var(--transition-element),
+    text-shadow var(--transition-element);
+  width: 100%;
+  display: block;
+  padding: 1.5rem;
+  position: relative;
+  text-align: center;
+  cursor: pointer;
+  text-transform: uppercase;
+}

@@ -1,0 +1,94 @@
+.greetings-page {
+  height: 100vh;
+  align-items: center;
+  display: flex;
+  gap: 0 8.4rem;
+  grid-column: 1 / -1;
+  grid-row: 1 / -1;
+  height: 100vh;
+  justify-content: center;
+  min-height: 40rem;
+  overflow: hidden;
+}
+
+.welcome-greeting {
+  font-size: 34.8rem;
+  font-weight: 700;
+  letter-spacing: -2rem;
+  color: var(--main-color);
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+}
+
+.welcome-content {
+  max-width: 73.4rem;
+  position: relative;
+}
+
+.welcome-content .title {
+  font-size: 2.6rem;
+  font-weight: 400;
+  letter-spacing: 0.12rem;
+  line-height: 1.52rem;
+  color: var(--main-text-color);
+  margin-bottom: 2.5rem;
+}
+
+.welcome-content .items {
+  font-size: 1.7rem;
+  font-weight: 400;
+  letter-spacing: 0.12rem;
+  line-height: 2.6rem;
+  color: var(--main-text-color);
+}
+
+.Typewriter__cursor {
+  visibility: hidden;
+}
+
+.items .Typewriter__cursor {
+  visibility: visible;
+}
+
+@media screen and (max-width: 900px) {
+  .greetings-page {
+    gap: 0 2.4rem;
+  }
+
+  .welcome-greeting {
+    font-size: 250px;
+    letter-spacing: normal;
+  }
+
+  .welcome-content .title {
+    font-size: 35px;
+  }
+
+  .welcome-content .items {
+    font-size: 25px;
+  }
+
+  .welcome-content {
+    padding-right: 30px;
+  }
+}
+
+@media screen and (max-width: 769px) {
+  .welcome-greeting {
+    display: none;
+  }
+
+  .welcome-content {
+    padding: 0px;
+    margin: 45px;
+  }
+
+  .welcome-content .items {
+    font-size: 19px;
+  }
+
+  .welcome-content .title {
+    font-size: 35px;
+  }
+}

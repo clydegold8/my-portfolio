@@ -1,0 +1,112 @@
+.level,
+.coins {
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: 0.2rem;
+  color: var(--statistics-text-color);
+  position: relative;
+  line-height: 2.4rem;
+}
+
+.level span,
+.coins span {
+  font-size: 16px;
+}
+
+.time-credits {
+  z-index: 1;
+  line-height: 2.4rem;
+}
+
+.credit-option {
+  font-size: 1.2rem;
+  font-weight: 400;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  transition: text-shadow var(--transition-element);
+}
+
+.level::before {
+  content: counter(count);
+  animation: counter 1s linear alternate;
+  animation-fill-mode: forwards;
+}
+
+.coins::before {
+  content: counter(count);
+  animation: counterTwo 3s linear alternate;
+  animation-fill-mode: forwards;
+}
+
+@keyframes counterTwo {
+  0% {
+    counter-increment: count 0;
+  }
+  10% {
+    counter-increment: count 4;
+  }
+  20% {
+    counter-increment: count 7;
+  }
+  30% {
+    counter-increment: count 10;
+  }
+  40% {
+    counter-increment: count 15;
+  }
+  50% {
+    counter-increment: count 17;
+  }
+  60% {
+    counter-increment: count 20;
+  }
+  70% {
+    counter-increment: count 23;
+  }
+  80% {
+    counter-increment: count 25;
+  }
+  90% {
+    counter-increment: count 28;
+  }
+  100% {
+    counter-increment: count 31;
+  }
+}
+
+@keyframes counter {
+    0% {
+      counter-increment: count 0;
+    }
+    10% {
+      counter-increment: count 4;
+    }
+    20% {
+      counter-increment: count 7;
+    }
+    30% {
+      counter-increment: count 10;
+    }
+    40% {
+      counter-increment: count 15;
+    }
+    50% {
+      counter-increment: count 17;
+    }
+    60% {
+      counter-increment: count 20;
+    }
+    70% {
+      counter-increment: count 23;
+    }
+    80% {
+      counter-increment: count 25;
+    }
+    90% {
+      counter-increment: count 28;
+    }
+    100% {
+      counter-increment: count 34;
+    }
+  }

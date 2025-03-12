@@ -1,0 +1,128 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+:root {
+  --size: 16px;
+  --data-hue: 0;
+  --data-image-color: 0deg;
+  --bg-creations-modal: #050607;
+  --data-saturation: 71%;
+  --data-lightness: 56%;
+  --data-main-color:
+    var(--data-hue), var(--data-saturation), var(--data-lightness);
+  --main-color: hsl(var(--data-main-color));
+  --main-dark-color: hsla(var(--data-main-color), 0.2);
+  --main-darklight-color: hsla(var(--data-main-color), 0.9);
+  --main-text-color: #fff;
+  --background-gradient: linear-gradient(
+    90deg,
+    hsla(var(--data-main-color), 0) 0%,
+    hsla(var(--data-main-color), 0.17) 51.94%,
+    hsla(var(--data-main-color), 0) 100%
+  );
+  --white: #ffffff;
+  --dark-grey: #7a7a7a;
+  --dark-border: #262626;
+  --dark-light-border: #333;
+  --statistics-text-color: #7dff68;
+  --stone-grey: #b2b7ba;
+  --frame-border-color: hsla(0, 0%, 100%, 0.1);
+  --modal-filter: brightness(13%);
+  --bg-creations-modal: #000000;
+  --main-background-color: #000003;
+  --box-shadow: 0rem 0rem 0.1rem var(--main-color);
+  --text-shadow: 0rem 0rem 0.1rem var(--main-color);
+  --text-shadow-black: 0rem 0rem 0.1rem var(--main-background-color);
+  --text-shadow-white: 0rem 0rem 0.1rem var(--main-text-color);
+  --clip-path-modal: polygon(
+    1.4rem 0rem,
+    100% 0rem,
+    100% 100%,
+    0% 100%,
+    0% 1.2rem
+  );
+  --height-large: 80rem;
+  --height-medium: 79.6rem;
+  --height-small: 69.6rem;
+  --legendary: 232, 187, 74;
+  --epic: 163, 53, 210;
+  --rare: 74, 175, 232;
+  --unusual: 93, 226, 106;
+  --transition-wrapper: 1.5s;
+  --transition-element: 0.2s;
+}
+
+body {
+  background-color: var(--main-background-color);
+}
+
+@layer components {
+  @import "./app-wrapper.css";
+  @import "./welcome.css";
+  @import "./button.css";
+  @import "./loader.css";
+  @import "./portfolio.css";
+  @import "./header.css";
+
+  .font-iceland {
+    font-family: var(--font-iceland);
+    text-transform: uppercase;
+  }
+
+  .font-big-shoulders {
+    font-family: var(--font-big-shoulders);
+    text-transform: uppercase;
+  }
+
+  .color-dark-grey {
+    color: var(--dark-grey);
+  }
+
+  .color-stone-grey {
+    color: var(--stone-grey);
+  }
+
+  .color-main-text {
+    color: var(--main-text-color);
+  }
+
+  .cursor-default {
+    cursor: default;
+  }
+
+  .hover-effect::after {
+    content: "";
+    width: 0px;
+    height: 1px;
+    display: block;
+    background: hsla(var(--data-main-color));
+    transition: 300ms;
+  }
+
+  .hover-effect:hover::after {
+    width: 100%;
+  }
+
+  .hover-btn:hover {
+    box-shadow: 1px 1px 10px 5px  hsla(var(--data-main-color), 0.75);
+    -webkit-box-shadow: 1px 1px 10px 5px hsla(var(--data-main-color), 0.75);
+    -moz-box-shadow: 1px 1px 10px 5px hsla(var(--data-main-color), 0.75);
+  }
+}
+
+/* constants css */
+::-webkit-scrollbar-thumb {
+  background-color: rgba(var(--data-main-color), 0.4);
+  box-shadow: 0.036rem 0.036rem 0.36rem 0.036rem var(--main-color) inset;
+  border-radius: 32rem;
+}
+
+::-webkit-scrollbar {
+  background-color: transparent;
+  width: 0.66rem;
+}
+
+::selection {
+  background-color: var(--main-color);
+  color: var(--main-background-color);
+}

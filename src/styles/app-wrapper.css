@@ -1,0 +1,15 @@
+.app_wrapper:before {
+    background: linear-gradient(
+      232deg,
+      hsla(var(--data-main-color), 0.33) 0,
+      hsla(var(--data-main-color), 0) 34.83%
+    );
+    content: "";
+    display: block;
+    height: 31rem;
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 58.3rem;
+    z-index: 0;
+  }
